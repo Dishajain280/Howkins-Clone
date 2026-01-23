@@ -740,6 +740,10 @@ width: 100%;
         flex-direction: column;
     }
 
+    .gallery-items{
+        flex-direction: inherit;
+        width:60%;
+
     .section-header h2 {
         font-size: 2rem;
     }
@@ -773,3 +777,4 @@ width: 100%;
         padding: 0.8rem 1.5rem;
     }
 }
+
