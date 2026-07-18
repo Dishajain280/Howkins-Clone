@@ -1,4 +1,4 @@
-# 🎯 Howkins App Clone - Vadika
+# 🎯 Howkins App Clone
 
 A fully responsive clone of the [Howkins App](https://howkins.webflow.io/) built with smooth animations and modern frontend practices.  
 This project replicates the design and functionality of the original site with pixel-perfect responsiveness across all devices.
